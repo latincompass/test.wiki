@@ -1,4 +1,3 @@
-[
 {
       "path": ".gitattributes",
       "mode": "100644",
@@ -14,4 +13,3 @@
       "sha": "163f97e940ca167f2d987f559713bc4a5f34b35f",
       "url": "https://api.github.com/repos/the-via/firmware/git/trees/163f97e940ca167f2d987f559713bc4a5f34b35f"
     }
-]
